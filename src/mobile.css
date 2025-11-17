@@ -1,0 +1,68 @@
+/* mobile.css — only affects small screens */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  /* container padding smaller for mobile */
+  div[style*="padding: 24px"] {
+    padding: 12px !important;
+  }
+
+  /* header stacks vertically */
+  header[style] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  /* title smaller */
+  header h1 {
+    font-size: 22px !important;
+  }
+
+  /* language dropdown + mood chips stack */
+  div[style*="display: 'flex'"][style*="flexWrap"] {
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+  }
+
+  /* mood chips smaller and scrollable horizontally */
+  div[style*="flex-wrap: 'wrap'"] {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scrollbar-width: thin;
+  }
+
+  button {
+    font-size: 13px !important;
+    padding: 6px 10px !important;
+  }
+
+  /* movie cards smaller in grid */
+  div[style*="gridTemplateColumns: 'repeat(auto-fill, minmax(200px"] {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  img[style*="height: 260px"] {
+    height: 200px !important;
+  }
+
+  /* watchlist cards smaller */
+  section div[style*="gridTemplateColumns: 'repeat(auto-fill, minmax(180px"] {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)) !important;
+  }
+
+  /* input box smaller */
+  input[style] {
+    padding: 8px !important;
+    font-size: 14px !important;
+  }
+
+  /* Load more button size adjust */
+  button[style*="padding: '10px 16px"] {
+    padding: 8px 12px !important;
+  }
+}
